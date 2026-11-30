@@ -2,7 +2,7 @@
 id: framework/pyserini
 type: framework
 slug: pyserini
-schema_version: 3.0
+schema_version: 3.1
 title: Pyserini
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/oneapi
 type: framework
 slug: oneapi
-schema_version: 3.0
+schema_version: 3.1
 title: oneAPI
 status: curated
 category: framework-category/gpu-programming

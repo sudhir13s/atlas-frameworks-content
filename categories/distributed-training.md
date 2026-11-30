@@ -2,7 +2,7 @@
 id: framework-category/distributed-training
 type: framework-category
 slug: distributed-training
-schema_version: 3.0
+schema_version: 3.1
 title: Distributed Training
 label: Distributed Training
 layer: train

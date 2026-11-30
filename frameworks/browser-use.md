@@ -2,7 +2,7 @@
 id: framework/browser-use
 type: framework
 slug: browser-use
-schema_version: 3.0
+schema_version: 3.1
 title: Browser Use
 status: discovered
 category: framework-category/agents

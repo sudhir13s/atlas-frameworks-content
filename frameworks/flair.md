@@ -2,7 +2,7 @@
 id: framework/flair
 type: framework
 slug: flair
-schema_version: 3.0
+schema_version: 3.1
 title: Flair
 status: curated
 kind: framework

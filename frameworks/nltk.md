@@ -2,7 +2,7 @@
 id: framework/nltk
 type: framework
 slug: nltk
-schema_version: 3.0
+schema_version: 3.1
 title: NLTK
 status: curated
 kind: library

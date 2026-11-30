@@ -2,7 +2,7 @@
 id: framework-category/mlops
 type: framework-category
 slug: mlops
-schema_version: 3.0
+schema_version: 3.1
 title: Experiment Tracking & MLOps
 label: Experiment Tracking & MLOps
 layer: operate

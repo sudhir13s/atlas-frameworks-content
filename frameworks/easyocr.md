@@ -2,7 +2,7 @@
 id: framework/easyocr
 type: framework
 slug: easyocr
-schema_version: 3.0
+schema_version: 3.1
 title: EasyOCR
 status: curated
 kind: library

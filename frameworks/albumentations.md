@@ -2,7 +2,7 @@
 id: framework/albumentations
 type: framework
 slug: albumentations
-schema_version: 3.0
+schema_version: 3.1
 title: AlbumentationsX
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/megatron-lm
 type: framework
 slug: megatron-lm
-schema_version: 3.0
+schema_version: 3.1
 title: Megatron-LM
 status: curated
 kind: framework

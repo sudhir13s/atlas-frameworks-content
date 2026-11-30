@@ -2,7 +2,7 @@
 id: framework-category/llm-serving
 type: framework-category
 slug: llm-serving
-schema_version: 3.0
+schema_version: 3.1
 title: Deployment & Serving
 label: Deployment & Serving
 layer: run

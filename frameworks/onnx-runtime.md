@@ -2,7 +2,7 @@
 id: framework/onnx-runtime
 type: framework
 slug: onnx-runtime
-schema_version: 3.0
+schema_version: 3.1
 title: ONNX Runtime
 status: curated
 kind: library

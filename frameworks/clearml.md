@@ -2,7 +2,7 @@
 id: framework/clearml
 type: framework
 slug: clearml
-schema_version: 3.0
+schema_version: 3.1
 title: ClearML
 status: curated
 kind: tool

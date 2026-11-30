@@ -2,7 +2,7 @@
 id: framework/<slug>
 type: framework
 slug: <slug>
-schema_version: 3.0              # the schema's current version; the schema refuses any other
+schema_version: 3.1              # the schema's current version; the schema refuses any other
 title: "<Project name>"
 status: curated                    # curated (a person wrote it; the six fields marked * are required) | discovered (repository facts only)
 kind: framework                    # framework | library | tool; omit until someone has judged it
@@ -20,9 +20,10 @@ language: <main implementation language>
 languages_supported: [<language>]
 maintained_by: "<who maintains it>"
 license_spdx: Apache-2.0           # or `license_note: "<licence text as the source gives it>"` when compound or proprietary
-github_url: "<url>"
+github_url: "<url>"                # at least one of github_url, docs_url, website_url is required
 docs_url: "<url>"
 website_url: "<url>"
+package: { registry: pypi, name: "<package name>" }  # optional; pypi | npm; read as declared, no metadata check
 maturity: production               # experimental | stable | production
 backing:
   type: corporate                  # corporate | foundation | community

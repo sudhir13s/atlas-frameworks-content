@@ -2,7 +2,7 @@
 id: framework/tensorrt
 type: framework
 slug: tensorrt
-schema_version: 3.0
+schema_version: 3.1
 title: TensorRT
 status: curated
 kind: library

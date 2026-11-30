@@ -2,7 +2,7 @@
 id: framework-category/fine-tuning
 type: framework-category
 slug: fine-tuning
-schema_version: 3.0
+schema_version: 3.1
 title: Fine-tuning & PEFT
 label: Fine-tuning & PEFT
 layer: train

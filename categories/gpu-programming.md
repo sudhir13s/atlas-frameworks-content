@@ -2,7 +2,7 @@
 id: framework-category/gpu-programming
 type: framework-category
 slug: gpu-programming
-schema_version: 3.0
+schema_version: 3.1
 title: GPU Programming
 label: GPU Programming
 layer: run

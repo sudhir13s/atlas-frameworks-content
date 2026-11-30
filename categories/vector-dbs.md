@@ -2,7 +2,7 @@
 id: framework-category/vector-dbs
 type: framework-category
 slug: vector-dbs
-schema_version: 3.0
+schema_version: 3.1
 title: Vector Databases
 label: Vector Databases
 layer: build

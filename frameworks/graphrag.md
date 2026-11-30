@@ -2,7 +2,7 @@
 id: framework/graphrag
 type: framework
 slug: graphrag
-schema_version: 3.0
+schema_version: 3.1
 title: GraphRAG
 status: curated
 kind: tool

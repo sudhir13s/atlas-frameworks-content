@@ -2,7 +2,7 @@
 id: framework/pdfminer-six
 type: framework
 slug: pdfminer-six
-schema_version: 3.0
+schema_version: 3.1
 title: pdfminer.six
 status: curated
 kind: library

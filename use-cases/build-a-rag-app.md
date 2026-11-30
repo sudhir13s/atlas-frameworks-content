@@ -2,7 +2,7 @@
 id: use-case/build-a-rag-app
 type: use-case
 slug: build-a-rag-app
-schema_version: 3.0
+schema_version: 3.1
 title: Build a RAG App
 label: Build a RAG app
 order: 1

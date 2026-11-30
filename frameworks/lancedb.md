@@ -2,7 +2,7 @@
 id: framework/lancedb
 type: framework
 slug: lancedb
-schema_version: 3.0
+schema_version: 3.1
 title: LanceDB
 status: curated
 kind: tool

@@ -2,7 +2,7 @@
 id: framework/triton
 type: framework
 slug: triton
-schema_version: 3.0
+schema_version: 3.1
 title: Triton
 status: curated
 kind: library

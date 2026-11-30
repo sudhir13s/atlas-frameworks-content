@@ -2,7 +2,7 @@
 id: framework-category/evaluation
 type: framework-category
 slug: evaluation
-schema_version: 3.0
+schema_version: 3.1
 title: Evaluation
 label: Evaluation
 layer: operate

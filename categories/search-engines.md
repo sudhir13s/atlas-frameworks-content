@@ -2,7 +2,7 @@
 id: framework-category/search-engines
 type: framework-category
 slug: search-engines
-schema_version: 3.0
+schema_version: 3.1
 title: Search Engines & Lexical Search
 label: Search Engines & Lexical Search
 layer: build

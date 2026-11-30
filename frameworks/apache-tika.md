@@ -2,7 +2,7 @@
 id: framework/apache-tika
 type: framework
 slug: apache-tika
-schema_version: 3.0
+schema_version: 3.1
 title: Apache Tika
 status: curated
 kind: library

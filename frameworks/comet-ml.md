@@ -2,7 +2,7 @@
 id: framework/comet-ml
 type: framework
 slug: comet-ml
-schema_version: 3.0
+schema_version: 3.1
 title: Comet
 status: curated
 kind: tool

@@ -2,7 +2,7 @@
 id: framework-category/<slug>
 type: framework-category
 slug: <slug>
-schema_version: 3.0              # the schema's current version; the schema refuses any other
+schema_version: 3.1              # the schema's current version; the schema refuses any other
 title: "<Human Readable Title>"
 label: "<Category name for the section heading>"
 layer: <build|train|data|run|operate|domain|other>   # the layer of the AI stack; the categories page groups by it

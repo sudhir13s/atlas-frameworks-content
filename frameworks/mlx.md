@@ -2,7 +2,7 @@
 id: framework/mlx
 type: framework
 slug: mlx
-schema_version: 3.0
+schema_version: 3.1
 title: MLX
 status: curated
 kind: framework

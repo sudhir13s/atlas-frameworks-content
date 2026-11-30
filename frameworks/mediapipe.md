@@ -2,7 +2,7 @@
 id: framework/mediapipe
 type: framework
 slug: mediapipe
-schema_version: 3.0
+schema_version: 3.1
 title: MediaPipe
 status: discovered
 category: framework-category/edge-mobile
@@ -18,6 +18,7 @@ registry_signals:
   source: https://github.com/google-ai-edge/mediapipe
 aliases:
 - google-ai-edge/mediapipe
+- google/mediapipe
 - mediapipe
 tags:
 - android
@@ -28,7 +29,7 @@ tags:
 - deep-learning
 - framework
 - graph-based
-updated: '2026-11-21'
+updated: '2026-11-30'
 sources:
 - url: https://github.com/google-ai-edge/mediapipe
   title: google-ai-edge/mediapipe — GitHub repository

@@ -2,7 +2,7 @@
 id: framework/agno
 type: framework
 slug: agno
-schema_version: 3.0
+schema_version: 3.1
 title: Agno
 status: discovered
 category: framework-category/agents

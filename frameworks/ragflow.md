@@ -2,7 +2,7 @@
 id: framework/ragflow
 type: framework
 slug: ragflow
-schema_version: 3.0
+schema_version: 3.1
 title: RAGFlow
 status: curated
 kind: tool
@@ -43,6 +43,9 @@ license_spdx: Apache-2.0
 github_url: https://github.com/infiniflow/ragflow
 docs_url: https://ragflow.io/docs/dev/
 website_url: https://ragflow.io
+package:
+  registry: pypi
+  name: ragflow-sdk
 ecosystem_connections:
 - framework/docling
 - framework/paddleocr
@@ -62,7 +65,7 @@ tags:
 - context-engine
 - knowledge-compilation
 - ai-agents
-updated: '2026-11-24'
+updated: '2026-11-30'
 sources:
 - url: https://github.com/infiniflow/ragflow
   title: GitHub repository

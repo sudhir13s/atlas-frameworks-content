@@ -2,7 +2,7 @@
 id: framework/langsmith
 type: framework
 slug: langsmith
-schema_version: 3.0
+schema_version: 3.1
 title: LangSmith
 status: curated
 kind: tool

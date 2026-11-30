@@ -2,7 +2,7 @@
 id: framework/spark-mllib
 type: framework
 slug: spark-mllib
-schema_version: 3.0
+schema_version: 3.1
 title: Apache Spark MLlib
 status: curated
 kind: library

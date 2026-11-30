@@ -2,7 +2,7 @@
 id: framework/onnx
 type: framework
 slug: onnx
-schema_version: 3.0
+schema_version: 3.1
 title: ONNX
 status: discovered
 category: framework-category/inference

@@ -2,7 +2,7 @@
 id: framework-category/agents
 type: framework-category
 slug: agents
-schema_version: 3.0
+schema_version: 3.1
 title: Agent Frameworks
 label: Agents
 layer: build

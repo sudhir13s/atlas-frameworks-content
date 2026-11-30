@@ -2,7 +2,7 @@
 id: framework/scrapegraph-ai
 type: framework
 slug: scrapegraph-ai
-schema_version: 3.0
+schema_version: 3.1
 title: ScrapeGraphAI
 status: curated
 kind: library

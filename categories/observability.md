@@ -2,7 +2,7 @@
 id: framework-category/observability
 type: framework-category
 slug: observability
-schema_version: 3.0
+schema_version: 3.1
 title: Observability & Tracing
 label: Observability & Tracing
 layer: operate

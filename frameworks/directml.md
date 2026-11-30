@@ -2,7 +2,7 @@
 id: framework/directml
 type: framework
 slug: directml
-schema_version: 3.0
+schema_version: 3.1
 title: DirectML
 status: curated
 kind: library
@@ -38,6 +38,9 @@ maintained_by: Microsoft
 license_note: 'DirectML redistributable: Microsoft Software License Terms, Microsoft DirectX Machine Learning (DirectML). GitHub samples repository: MIT'
 github_url: https://github.com/microsoft/DirectML
 docs_url: https://learn.microsoft.com/en-us/windows/ai/directml/dml
+package:
+  registry: pypi
+  name: torch-directml
 backing:
   type: corporate
   orgs:
@@ -57,7 +60,7 @@ tags:
 - windows
 - directx
 - inference
-updated: '2026-11-25'
+updated: '2026-11-30'
 sources:
 - url: https://learn.microsoft.com/en-us/windows/ai/directml/dml
   title: Introduction to DirectML (Microsoft Learn)

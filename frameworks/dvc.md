@@ -2,7 +2,7 @@
 id: framework/dvc
 type: framework
 slug: dvc
-schema_version: 3.0
+schema_version: 3.1
 title: DVC (Data Version Control)
 status: curated
 kind: tool

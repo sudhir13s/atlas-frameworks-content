@@ -2,7 +2,7 @@
 id: framework/copilotkit
 type: framework
 slug: copilotkit
-schema_version: 3.0
+schema_version: 3.1
 title: CopilotKit
 status: discovered
 category: framework-category/agents
@@ -12,6 +12,9 @@ maintained_by: CopilotKit
 license_spdx: MIT
 github_url: https://github.com/CopilotKit/CopilotKit
 website_url: https://docs.copilotkit.ai
+package:
+  registry: npm
+  name: '@copilotkit/react-core'
 registry_signals:
   github_stars: 38854
   latest_version: 0.1.97
@@ -29,7 +32,7 @@ tags:
 - ai-agent
 - ai-assistant
 - assistant
-updated: '2026-11-21'
+updated: '2026-11-30'
 sources:
 - url: https://github.com/CopilotKit/CopilotKit
   title: CopilotKit/CopilotKit — GitHub repository

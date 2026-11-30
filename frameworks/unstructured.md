@@ -2,7 +2,7 @@
 id: framework/unstructured
 type: framework
 slug: unstructured
-schema_version: 3.0
+schema_version: 3.1
 title: Unstructured
 status: curated
 kind: library

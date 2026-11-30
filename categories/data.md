@@ -2,7 +2,7 @@
 id: framework-category/data
 type: framework-category
 slug: data
-schema_version: 3.0
+schema_version: 3.1
 title: Data & ETL Frameworks
 label: Data & ETL
 layer: data

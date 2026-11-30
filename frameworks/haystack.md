@@ -2,7 +2,7 @@
 id: framework/haystack
 type: framework
 slug: haystack
-schema_version: 3.0
+schema_version: 3.1
 title: Haystack
 status: curated
 kind: framework

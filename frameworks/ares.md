@@ -2,7 +2,7 @@
 id: framework/ares
 type: framework
 slug: ares
-schema_version: 3.0
+schema_version: 3.1
 title: ARES
 status: curated
 kind: framework

@@ -2,7 +2,7 @@
 id: framework/guidellm
 type: framework
 slug: guidellm
-schema_version: 3.0
+schema_version: 3.1
 title: GuideLLM
 status: discovered
 kind: tool

@@ -2,7 +2,7 @@
 id: framework-category/llm-frameworks
 type: framework-category
 slug: llm-frameworks
-schema_version: 3.0
+schema_version: 3.1
 title: LLM Frameworks
 label: LLM Frameworks
 layer: build

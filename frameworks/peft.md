@@ -2,7 +2,7 @@
 id: framework/peft
 type: framework
 slug: peft
-schema_version: 3.0
+schema_version: 3.1
 title: PEFT
 status: discovered
 category: framework-category/fine-tuning

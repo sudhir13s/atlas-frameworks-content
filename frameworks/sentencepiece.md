@@ -2,7 +2,7 @@
 id: framework/sentencepiece
 type: framework
 slug: sentencepiece
-schema_version: 3.0
+schema_version: 3.1
 title: SentencePiece
 status: curated
 kind: library

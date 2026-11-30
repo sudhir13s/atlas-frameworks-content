@@ -2,7 +2,7 @@
 id: framework/pyrit
 type: framework
 slug: pyrit
-schema_version: 3.0
+schema_version: 3.1
 title: PyRIT
 status: discovered
 category: framework-category/guardrails

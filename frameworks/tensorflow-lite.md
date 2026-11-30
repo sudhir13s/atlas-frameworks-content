@@ -2,7 +2,7 @@
 id: framework/tensorflow-lite
 type: framework
 slug: tensorflow-lite
-schema_version: 3.0
+schema_version: 3.1
 title: LiteRT
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/detectron2
 type: framework
 slug: detectron2
-schema_version: 3.0
+schema_version: 3.1
 title: Detectron2
 status: curated
 kind: framework

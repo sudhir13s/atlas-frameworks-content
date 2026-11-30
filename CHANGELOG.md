@@ -5,6 +5,21 @@ All notable changes to `ai-frameworks-content`. Grouped by schema version / rele
 
 ## [Unreleased]
 
+### Schema 3.1 (a declared package, a required link; additive field, tighter rule)
+
+All records were converted to `3.1` by changing `schema_version` only; `updated` was left alone
+except on the records whose content changed.
+
+- **Added** optional `framework.package` (`registry`: `pypi` or `npm`, and `name`): the published
+  package whose downloads and version the sync reads. It is believed as declared, without the
+  check that the package's metadata names the repository, and npm is read whatever the record's
+  languages are.
+- **Changed** a `framework` must carry at least one of `github_url`, `docs_url` or `website_url`;
+  a record with none is refused.
+- **Set** `package` on dify, mem0, CopilotKit, DirectML and RAGFlow.
+- **Added** the former repository names as `aliases` on LlamaFactory, MediaPipe and MetaGPT, so
+  their packages, whose metadata still names the old repository, are matched.
+
 ### Schema 3.0 (a stated `status`, strict schemas, a real version; breaking)
 
 All 180 records were converted by the consumer's `atlas migrate frameworks-restructure`. The
