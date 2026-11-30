@@ -2,7 +2,7 @@
 id: framework/diffusers
 type: framework
 slug: diffusers
-schema_version: 3.0
+schema_version: 3.1
 title: Diffusers
 status: discovered
 category: framework-category/other

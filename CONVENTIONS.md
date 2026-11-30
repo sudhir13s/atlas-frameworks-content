@@ -37,7 +37,7 @@ own fields — see `schema/<type>.schema.json`. Put **structured/reference data 
 - `tags`: lowercase, hyphen-separated.
 - `updated`: ISO date (`YYYY-MM-DD`).
 - `sources[]`: `{ url, title, trust }` — `trust` in `[0,1]`. Open-source-first; cite, do not copy.
-- `schema_version`: the version of the type's schema. Every schema fixes the value (`3.0`) and a record with any other is refused; a breaking change raises it and converts every record.
+- `schema_version`: the version of the type's schema. Every schema fixes the value (`3.1`) and a record with any other is refused; a breaking change raises it and converts every record.
 - **No unknown fields** on any type, at the top level or inside a block of fixed shape.
 
 ## Body sections
@@ -71,7 +71,12 @@ own fields — see `schema/<type>.schema.json`. Put **structured/reference data 
   copied from GitHub facts alone, because no fact says which it is. `category` is a
   `framework-category/<slug>` ID. Authored fields: `tagline`, `description`, `best_for`,
   `not_ideal_for`, `key_features`, `use_cases`, `pros`, `cons`, `language`, `languages_supported`,
-  `subcategory`, the three URLs, `maintained_by`, `maturity`, `backing`. The licence is `license_spdx` (one
+  `subcategory`, the three URLs, `maintained_by`, `maturity`, `backing`. A record names **at least
+  one link**: `github_url`, `docs_url` or `website_url`; one with none is refused (delete it). The
+  optional `package` (`registry`: `pypi` or `npm`, and `name`) is the published package whose
+  downloads and version the sync reads, trusted as declared: set it when the package's metadata
+  does not link the repository, or when the repository's languages do not show where it is
+  published. The licence is `license_spdx` (one
   SPDX identifier) or, when compound or proprietary, `license_note` (the original text). GPU
   support is not a field here: it lives, with its source pages, in the `framework-support` record
   of the hardware content repo whose `framework` names this record.

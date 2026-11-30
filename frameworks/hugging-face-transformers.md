@@ -2,7 +2,7 @@
 id: framework/hugging-face-transformers
 type: framework
 slug: hugging-face-transformers
-schema_version: 3.0
+schema_version: 3.1
 title: Hugging Face Transformers
 status: curated
 kind: library

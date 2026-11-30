@@ -2,7 +2,7 @@
 id: framework/llamafactory
 type: framework
 slug: llamafactory
-schema_version: 3.0
+schema_version: 3.1
 title: LlamaFactory
 status: discovered
 category: framework-category/fine-tuning
@@ -18,6 +18,7 @@ registry_signals:
   source: https://github.com/hiyouga/LlamaFactory
 aliases:
 - hiyouga/LlamaFactory
+- hiyouga/LLaMA-Factory
 tags:
 - agent
 - ai
@@ -27,7 +28,7 @@ tags:
 - gpt
 - instruction-tuning
 - large-language-models
-updated: '2026-11-21'
+updated: '2026-11-30'
 sources:
 - url: https://github.com/hiyouga/LlamaFactory
   title: hiyouga/LlamaFactory — GitHub repository

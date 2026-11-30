@@ -2,7 +2,7 @@
 id: framework/pymupdf
 type: framework
 slug: pymupdf
-schema_version: 3.0
+schema_version: 3.1
 title: PyMuPDF
 status: curated
 kind: library

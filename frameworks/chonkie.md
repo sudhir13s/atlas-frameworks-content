@@ -2,7 +2,7 @@
 id: framework/chonkie
 type: framework
 slug: chonkie
-schema_version: 3.0
+schema_version: 3.1
 title: Chonkie
 status: curated
 kind: library

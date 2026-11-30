@@ -2,7 +2,7 @@
 id: framework/llamaindex
 type: framework
 slug: llamaindex
-schema_version: 3.0
+schema_version: 3.1
 title: LlamaIndex
 status: curated
 kind: framework

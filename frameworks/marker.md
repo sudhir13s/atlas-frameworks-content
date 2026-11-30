@@ -2,7 +2,7 @@
 id: framework/marker
 type: framework
 slug: marker
-schema_version: 3.0
+schema_version: 3.1
 title: Marker
 status: curated
 kind: tool

@@ -2,7 +2,7 @@
 id: framework/datasets
 type: framework
 slug: datasets
-schema_version: 3.0
+schema_version: 3.1
 title: Hugging Face Datasets
 status: discovered
 category: framework-category/data

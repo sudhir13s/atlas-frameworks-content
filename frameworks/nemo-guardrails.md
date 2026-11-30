@@ -2,7 +2,7 @@
 id: framework/nemo-guardrails
 type: framework
 slug: nemo-guardrails
-schema_version: 3.0
+schema_version: 3.1
 title: NeMo Guardrails
 status: discovered
 kind: library

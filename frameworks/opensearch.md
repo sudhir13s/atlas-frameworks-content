@@ -2,7 +2,7 @@
 id: framework/opensearch
 type: framework
 slug: opensearch
-schema_version: 3.0
+schema_version: 3.1
 title: OpenSearch
 status: curated
 kind: tool

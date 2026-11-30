@@ -2,7 +2,7 @@
 id: framework/polars
 type: framework
 slug: polars
-schema_version: 3.0
+schema_version: 3.1
 title: Polars
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/surya
 type: framework
 slug: surya
-schema_version: 3.0
+schema_version: 3.1
 title: Surya
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/deepeval
 type: framework
 slug: deepeval
-schema_version: 3.0
+schema_version: 3.1
 title: DeepEval
 status: curated
 kind: framework

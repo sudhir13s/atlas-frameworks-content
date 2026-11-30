@@ -2,7 +2,7 @@
 id: framework/hyperopt
 type: framework
 slug: hyperopt
-schema_version: 3.0
+schema_version: 3.1
 title: Hyperopt
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework-category/edge-mobile
 type: framework-category
 slug: edge-mobile
-schema_version: 3.0
+schema_version: 3.1
 title: Edge and Mobile
 label: Edge and Mobile
 layer: run

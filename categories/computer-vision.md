@@ -2,7 +2,7 @@
 id: framework-category/computer-vision
 type: framework-category
 slug: computer-vision
-schema_version: 3.0
+schema_version: 3.1
 title: Computer Vision
 label: Computer Vision
 layer: domain

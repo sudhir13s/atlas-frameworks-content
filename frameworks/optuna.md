@@ -2,7 +2,7 @@
 id: framework/optuna
 type: framework
 slug: optuna
-schema_version: 3.0
+schema_version: 3.1
 title: Optuna
 status: curated
 kind: framework

@@ -2,7 +2,7 @@
 id: framework/whisper-cpp
 type: framework
 slug: whisper-cpp
-schema_version: 3.0
+schema_version: 3.1
 title: whisper.cpp
 status: discovered
 category: framework-category/inference

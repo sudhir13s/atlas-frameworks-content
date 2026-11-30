@@ -2,7 +2,7 @@
 id: framework/langflow
 type: framework
 slug: langflow
-schema_version: 3.0
+schema_version: 3.1
 title: Langflow
 status: discovered
 category: framework-category/llm-frameworks

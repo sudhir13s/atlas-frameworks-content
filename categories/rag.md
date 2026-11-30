@@ -2,7 +2,7 @@
 id: framework-category/rag
 type: framework-category
 slug: rag
-schema_version: 3.0
+schema_version: 3.1
 title: RAG Frameworks
 label: RAG
 layer: build

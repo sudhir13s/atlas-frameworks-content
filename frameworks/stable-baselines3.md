@@ -2,7 +2,7 @@
 id: framework/stable-baselines3
 type: framework
 slug: stable-baselines3
-schema_version: 3.0
+schema_version: 3.1
 title: Stable Baselines3
 status: curated
 kind: library

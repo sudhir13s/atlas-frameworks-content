@@ -2,7 +2,7 @@
 id: framework-category/reinforcement-learning
 type: framework-category
 slug: reinforcement-learning
-schema_version: 3.0
+schema_version: 3.1
 title: Reinforcement Learning
 label: Reinforcement Learning
 layer: train

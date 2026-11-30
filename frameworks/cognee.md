@@ -2,7 +2,7 @@
 id: framework/cognee
 type: framework
 slug: cognee
-schema_version: 3.0
+schema_version: 3.1
 title: Cognee
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/python-sdk
 type: framework
 slug: python-sdk
-schema_version: 3.0
+schema_version: 3.1
 title: MCP Python SDK
 status: discovered
 category: framework-category/agents

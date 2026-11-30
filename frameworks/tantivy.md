@@ -2,7 +2,7 @@
 id: framework/tantivy
 type: framework
 slug: tantivy
-schema_version: 3.0
+schema_version: 3.1
 title: Tantivy
 status: curated
 kind: library

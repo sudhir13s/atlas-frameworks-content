@@ -2,7 +2,7 @@
 id: framework/deepspeed
 type: framework
 slug: deepspeed
-schema_version: 3.0
+schema_version: 3.1
 title: DeepSpeed
 status: curated
 kind: library

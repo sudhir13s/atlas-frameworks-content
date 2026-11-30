@@ -2,7 +2,7 @@
 id: framework/scikit-learn
 type: framework
 slug: scikit-learn
-schema_version: 3.0
+schema_version: 3.1
 title: scikit-learn
 status: curated
 kind: library

@@ -66,7 +66,7 @@
   },
   "properties": {
     "type": { "const": "use-case" },
-    "schema_version": { "const": 3.0 },
+    "schema_version": { "const": 3.1 },
     "label": { "type": "string", "minLength": 1, "description": "short human label shown in the goal list" },
     "order": { "type": "integer", "description": "display order on the getting-started page" },
     "goal": { "type": "string", "minLength": 1, "description": "one sentence: what the finished system does" },

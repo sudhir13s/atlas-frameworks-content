@@ -2,7 +2,7 @@
 id: framework/localai
 type: framework
 slug: localai
-schema_version: 3.0
+schema_version: 3.1
 title: LocalAI
 status: discovered
 category: framework-category/llm-serving

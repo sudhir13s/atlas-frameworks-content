@@ -2,7 +2,7 @@
 id: framework-category/automl
 type: framework-category
 slug: automl
-schema_version: 3.0
+schema_version: 3.1
 title: AutoML
 label: AutoML
 layer: train

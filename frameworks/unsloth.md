@@ -2,7 +2,7 @@
 id: framework/unsloth
 type: framework
 slug: unsloth
-schema_version: 3.0
+schema_version: 3.1
 title: Unsloth
 status: discovered
 category: framework-category/fine-tuning

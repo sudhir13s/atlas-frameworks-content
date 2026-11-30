@@ -2,7 +2,7 @@
 id: framework/openai-agents-python
 type: framework
 slug: openai-agents-python
-schema_version: 3.0
+schema_version: 3.1
 title: OpenAI Agents SDK
 status: discovered
 category: framework-category/agents

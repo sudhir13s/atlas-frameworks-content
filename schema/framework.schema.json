@@ -9,11 +9,15 @@
       "description": "a curated record carries the hand-written fields; a discovered one holds repository facts only, so none of them is required of it",
       "if": { "properties": { "status": { "const": "curated" } }, "required": ["status"] },
       "then": { "required": ["subcategory", "description", "best_for", "key_features", "use_cases", "pros"] }
+    },
+    {
+      "description": "every record links somewhere a reader can go; a project with no repository, documentation or website is not catalogued",
+      "anyOf": [{ "required": ["github_url"] }, { "required": ["docs_url"] }, { "required": ["website_url"] }]
     }
   ],
   "properties": {
     "type": { "const": "framework" },
-    "schema_version": { "const": 3.0 },
+    "schema_version": { "const": 3.1 },
     "status": {
       "type": "string",
       "enum": ["curated", "discovered"],
@@ -53,6 +57,16 @@
     "github_url": { "type": "string", "format": "uri" },
     "docs_url": { "type": "string", "format": "uri" },
     "website_url": { "type": "string", "format": "uri" },
+    "package": {
+      "type": "object",
+      "required": ["registry", "name"],
+      "additionalProperties": false,
+      "description": "the published package whose downloads and version are read, believed as declared without checking its metadata; set when the package does not link the repository or the languages do not show where it is published",
+      "properties": {
+        "registry": { "type": "string", "enum": ["pypi", "npm"] },
+        "name": { "type": "string", "minLength": 1, "description": "the name on the registry, scope included for npm (@scope/name)" }
+      }
+    },
     "maturity": { "type": "string", "enum": ["experimental", "stable", "production"] },
     "backing": {
       "type": "object",

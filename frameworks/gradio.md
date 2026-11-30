@@ -2,7 +2,7 @@
 id: framework/gradio
 type: framework
 slug: gradio
-schema_version: 3.0
+schema_version: 3.1
 title: Gradio
 status: discovered
 category: framework-category/other

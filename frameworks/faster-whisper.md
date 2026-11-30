@@ -2,7 +2,7 @@
 id: framework/faster-whisper
 type: framework
 slug: faster-whisper
-schema_version: 3.0
+schema_version: 3.1
 title: faster-whisper
 status: discovered
 category: framework-category/inference

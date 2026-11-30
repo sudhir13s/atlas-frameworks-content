@@ -2,7 +2,7 @@
 id: framework/meilisearch
 type: framework
 slug: meilisearch
-schema_version: 3.0
+schema_version: 3.1
 title: Meilisearch
 status: curated
 kind: tool

@@ -2,7 +2,7 @@
 id: framework-category/other
 type: framework-category
 slug: other
-schema_version: 3.0
+schema_version: 3.1
 title: Other
 label: Other
 layer: other

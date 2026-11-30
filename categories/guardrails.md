@@ -2,7 +2,7 @@
 id: framework-category/guardrails
 type: framework-category
 slug: guardrails
-schema_version: 3.0
+schema_version: 3.1
 title: Guardrails & Safety
 label: Guardrails & Safety
 layer: operate

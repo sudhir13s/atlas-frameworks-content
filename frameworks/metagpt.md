@@ -2,7 +2,7 @@
 id: framework/metagpt
 type: framework
 slug: metagpt
-schema_version: 3.0
+schema_version: 3.1
 title: MetaGPT
 status: discovered
 category: framework-category/agents
@@ -18,13 +18,14 @@ registry_signals:
   source: https://github.com/FoundationAgents/MetaGPT
 aliases:
 - FoundationAgents/MetaGPT
+- geekan/MetaGPT
 tags:
 - agent
 - gpt
 - llm
 - metagpt
 - multi-agent
-updated: '2026-11-21'
+updated: '2026-11-30'
 sources:
 - url: https://github.com/FoundationAgents/MetaGPT
   title: FoundationAgents/MetaGPT — GitHub repository

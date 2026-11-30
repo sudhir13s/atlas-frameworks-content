@@ -2,7 +2,7 @@
 id: framework/xgboost
 type: framework
 slug: xgboost
-schema_version: 3.0
+schema_version: 3.1
 title: XGBoost
 status: discovered
 category: framework-category/training

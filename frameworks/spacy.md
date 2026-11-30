@@ -2,7 +2,7 @@
 id: framework/spacy
 type: framework
 slug: spacy
-schema_version: 3.0
+schema_version: 3.1
 title: spaCy
 status: curated
 kind: library

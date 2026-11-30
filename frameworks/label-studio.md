@@ -2,7 +2,7 @@
 id: framework/label-studio
 type: framework
 slug: label-studio
-schema_version: 3.0
+schema_version: 3.1
 title: Label Studio
 status: discovered
 category: framework-category/data

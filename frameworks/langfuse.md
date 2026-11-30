@@ -2,7 +2,7 @@
 id: framework/langfuse
 type: framework
 slug: langfuse
-schema_version: 3.0
+schema_version: 3.1
 title: Langfuse
 status: discovered
 category: framework-category/observability

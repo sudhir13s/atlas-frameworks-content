@@ -2,7 +2,7 @@
 id: framework/tensorflow
 type: framework
 slug: tensorflow
-schema_version: 3.0
+schema_version: 3.1
 title: TensorFlow
 status: curated
 kind: framework

@@ -2,7 +2,7 @@
 id: framework-category/document-parsing
 type: framework-category
 slug: document-parsing
-schema_version: 3.0
+schema_version: 3.1
 title: Document Parsing & OCR
 label: Document Parsing & OCR
 layer: data

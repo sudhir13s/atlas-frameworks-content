@@ -2,7 +2,7 @@
 id: framework/garak
 type: framework
 slug: garak
-schema_version: 3.0
+schema_version: 3.1
 title: garak
 status: discovered
 kind: tool

@@ -2,7 +2,7 @@
 id: framework/rerankers
 type: framework
 slug: rerankers
-schema_version: 3.0
+schema_version: 3.1
 title: rerankers
 status: curated
 kind: library

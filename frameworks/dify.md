@@ -2,7 +2,7 @@
 id: framework/dify
 type: framework
 slug: dify
-schema_version: 3.0
+schema_version: 3.1
 title: Dify
 status: discovered
 category: framework-category/llm-frameworks
@@ -12,6 +12,9 @@ maintained_by: langgenius
 license_note: Other
 github_url: https://github.com/langgenius/dify
 website_url: https://dify.ai
+package:
+  registry: pypi
+  name: dify-client
 registry_signals:
   github_stars: 161597
   observed_at: '2026-11-21'
@@ -28,7 +31,7 @@ tags:
 - automation
 - claude
 - deepseek
-updated: '2026-11-21'
+updated: '2026-11-30'
 sources:
 - url: https://github.com/langgenius/dify
   title: langgenius/dify — GitHub repository

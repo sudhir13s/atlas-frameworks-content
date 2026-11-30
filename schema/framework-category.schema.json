@@ -6,7 +6,7 @@
   "allOf": [{ "$ref": "_shared.schema.json#/$defs/base" }],
   "properties": {
     "type": { "const": "framework-category" },
-    "schema_version": { "const": 3.0 },
+    "schema_version": { "const": 3.1 },
     "label": { "type": "string", "minLength": 1, "description": "category name shown as the section heading" },
     "layer": {
       "enum": ["build", "train", "data", "run", "operate", "domain", "other"],

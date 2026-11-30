@@ -2,7 +2,7 @@
 id: framework/e2b
 type: framework
 slug: e2b
-schema_version: 3.0
+schema_version: 3.1
 title: E2B
 status: discovered
 category: framework-category/agents

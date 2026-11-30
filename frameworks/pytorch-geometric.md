@@ -2,7 +2,7 @@
 id: framework/pytorch-geometric
 type: framework
 slug: pytorch-geometric
-schema_version: 3.0
+schema_version: 3.1
 title: PyG (PyTorch Geometric)
 status: discovered
 category: framework-category/training

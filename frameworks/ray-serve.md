@@ -2,7 +2,7 @@
 id: framework/ray-serve
 type: framework
 slug: ray-serve
-schema_version: 3.0
+schema_version: 3.1
 title: Ray Serve
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/gensim
 type: framework
 slug: gensim
-schema_version: 3.0
+schema_version: 3.1
 title: Gensim
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/mlflow
 type: framework
 slug: mlflow
-schema_version: 3.0
+schema_version: 3.1
 title: MLflow
 status: curated
 kind: tool

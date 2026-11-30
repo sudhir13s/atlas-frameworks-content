@@ -2,7 +2,7 @@
 id: framework/guardrails-ai
 type: framework
 slug: guardrails-ai
-schema_version: 3.0
+schema_version: 3.1
 title: Guardrails AI
 status: discovered
 category: framework-category/guardrails

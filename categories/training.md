@@ -2,7 +2,7 @@
 id: framework-category/training
 type: framework-category
 slug: training
-schema_version: 3.0
+schema_version: 3.1
 title: Training Frameworks
 label: Training
 layer: train

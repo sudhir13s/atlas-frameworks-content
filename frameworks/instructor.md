@@ -2,7 +2,7 @@
 id: framework/instructor
 type: framework
 slug: instructor
-schema_version: 3.0
+schema_version: 3.1
 title: Instructor
 status: discovered
 kind: library

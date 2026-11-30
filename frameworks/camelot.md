@@ -2,7 +2,7 @@
 id: framework/camelot
 type: framework
 slug: camelot
-schema_version: 3.0
+schema_version: 3.1
 title: Camelot
 status: curated
 kind: library
