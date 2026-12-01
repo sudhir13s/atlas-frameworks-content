@@ -2,7 +2,7 @@
 id: framework/ocrmypdf
 type: framework
 slug: ocrmypdf
-schema_version: 3.1
+schema_version: 3.2
 title: OCRmyPDF
 status: curated
 kind: tool

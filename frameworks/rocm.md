@@ -2,7 +2,7 @@
 id: framework/rocm
 type: framework
 slug: rocm
-schema_version: 3.1
+schema_version: 3.2
 title: ROCm
 status: curated
 category: framework-category/gpu-programming

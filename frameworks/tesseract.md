@@ -2,7 +2,7 @@
 id: framework/tesseract
 type: framework
 slug: tesseract
-schema_version: 3.1
+schema_version: 3.2
 title: Tesseract OCR
 status: curated
 kind: tool

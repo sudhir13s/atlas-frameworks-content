@@ -2,7 +2,7 @@
 id: framework/keras-tuner
 type: framework
 slug: keras-tuner
-schema_version: 3.1
+schema_version: 3.2
 title: KerasTuner
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/triton-inference-server
 type: framework
 slug: triton-inference-server
-schema_version: 3.1
+schema_version: 3.2
 title: Triton Inference Server
 status: curated
 kind: tool

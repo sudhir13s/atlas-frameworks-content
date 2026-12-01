@@ -2,7 +2,7 @@
 id: framework/typesense
 type: framework
 slug: typesense
-schema_version: 3.1
+schema_version: 3.2
 title: Typesense
 status: curated
 kind: tool

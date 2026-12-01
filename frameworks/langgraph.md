@@ -2,7 +2,7 @@
 id: framework/langgraph
 type: framework
 slug: langgraph
-schema_version: 3.1
+schema_version: 3.2
 title: LangGraph
 status: discovered
 category: framework-category/agents

@@ -2,7 +2,7 @@
 id: framework/agentscope
 type: framework
 slug: agentscope
-schema_version: 3.1
+schema_version: 3.2
 title: AgentScope
 status: discovered
 category: framework-category/agents

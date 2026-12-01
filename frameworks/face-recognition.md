@@ -2,7 +2,7 @@
 id: framework/face-recognition
 type: framework
 slug: face-recognition
-schema_version: 3.1
+schema_version: 3.2
 title: Face Recognition
 status: discovered
 category: framework-category/computer-vision

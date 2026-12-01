@@ -2,7 +2,7 @@
 id: framework/mmdetection
 type: framework
 slug: mmdetection
-schema_version: 3.1
+schema_version: 3.2
 title: MMDetection
 status: curated
 kind: framework

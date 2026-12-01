@@ -2,7 +2,7 @@
 id: framework/mediapipe
 type: framework
 slug: mediapipe
-schema_version: 3.1
+schema_version: 3.2
 title: MediaPipe
 status: discovered
 category: framework-category/edge-mobile

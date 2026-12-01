@@ -2,7 +2,7 @@
 id: framework/flashrank
 type: framework
 slug: flashrank
-schema_version: 3.1
+schema_version: 3.2
 title: FlashRank
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/docling
 type: framework
 slug: docling
-schema_version: 3.1
+schema_version: 3.2
 title: Docling
 status: curated
 kind: library

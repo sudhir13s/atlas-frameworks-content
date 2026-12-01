@@ -2,7 +2,7 @@
 id: framework/trl
 type: framework
 slug: trl
-schema_version: 3.1
+schema_version: 3.2
 title: TRL
 status: discovered
 kind: library

@@ -2,7 +2,7 @@
 id: framework/google-adk
 type: framework
 slug: google-adk
-schema_version: 3.1
+schema_version: 3.2
 title: Agent Development Kit (ADK)
 status: curated
 kind: framework

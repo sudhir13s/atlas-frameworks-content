@@ -2,7 +2,7 @@
 id: framework/ollama
 type: framework
 slug: ollama
-schema_version: 3.1
+schema_version: 3.2
 title: Ollama
 status: curated
 kind: tool

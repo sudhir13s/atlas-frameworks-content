@@ -2,7 +2,7 @@
 id: framework/ray-train
 type: framework
 slug: ray-train
-schema_version: 3.1
+schema_version: 3.2
 title: Ray Train
 status: curated
 kind: library

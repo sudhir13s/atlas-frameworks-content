@@ -2,7 +2,7 @@
 id: framework/lm-evaluation-harness
 type: framework
 slug: lm-evaluation-harness
-schema_version: 3.1
+schema_version: 3.2
 title: Language Model Evaluation Harness
 status: discovered
 category: framework-category/evaluation

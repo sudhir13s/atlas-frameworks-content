@@ -2,7 +2,7 @@
 id: framework/flaml
 type: framework
 slug: flaml
-schema_version: 3.1
+schema_version: 3.2
 title: FLAML
 status: curated
 kind: library

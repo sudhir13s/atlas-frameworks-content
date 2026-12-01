@@ -2,7 +2,7 @@
 id: framework/kserve
 type: framework
 slug: kserve
-schema_version: 3.1
+schema_version: 3.2
 title: KServe
 status: curated
 kind: tool

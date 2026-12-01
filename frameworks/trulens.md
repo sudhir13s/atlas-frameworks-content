@@ -2,7 +2,7 @@
 id: framework/trulens
 type: framework
 slug: trulens
-schema_version: 3.1
+schema_version: 3.2
 title: TruLens
 status: curated
 kind: library

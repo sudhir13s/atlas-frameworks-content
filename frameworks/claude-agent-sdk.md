@@ -2,7 +2,7 @@
 id: framework/claude-agent-sdk
 type: framework
 slug: claude-agent-sdk
-schema_version: 3.1
+schema_version: 3.2
 title: Claude Agent SDK
 status: curated
 kind: library

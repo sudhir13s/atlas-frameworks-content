@@ -2,7 +2,7 @@
 id: framework/semantic-kernel
 type: framework
 slug: semantic-kernel
-schema_version: 3.1
+schema_version: 3.2
 title: Semantic Kernel
 status: curated
 kind: framework

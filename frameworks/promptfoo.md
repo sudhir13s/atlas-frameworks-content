@@ -2,7 +2,7 @@
 id: framework/promptfoo
 type: framework
 slug: promptfoo
-schema_version: 3.1
+schema_version: 3.2
 title: Promptfoo
 status: curated
 kind: tool

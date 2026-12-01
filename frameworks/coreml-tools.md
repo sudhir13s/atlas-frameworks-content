@@ -2,7 +2,7 @@
 id: framework/coreml-tools
 type: framework
 slug: coreml-tools
-schema_version: 3.1
+schema_version: 3.2
 title: Core ML Tools
 status: curated
 kind: library

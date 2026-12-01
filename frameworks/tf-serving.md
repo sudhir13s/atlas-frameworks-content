@@ -2,7 +2,7 @@
 id: framework/tf-serving
 type: framework
 slug: tf-serving
-schema_version: 3.1
+schema_version: 3.2
 title: TensorFlow Serving
 status: curated
 kind: tool

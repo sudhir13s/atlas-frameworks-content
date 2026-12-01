@@ -2,7 +2,7 @@
 id: framework/outlines
 type: framework
 slug: outlines
-schema_version: 3.1
+schema_version: 3.2
 title: Outlines
 status: curated
 kind: library

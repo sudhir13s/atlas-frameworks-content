@@ -2,7 +2,7 @@
 id: framework/keras
 type: framework
 slug: keras
-schema_version: 3.1
+schema_version: 3.2
 title: Keras
 status: curated
 kind: framework

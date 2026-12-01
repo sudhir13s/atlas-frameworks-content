@@ -2,7 +2,7 @@
 id: framework/crewai
 type: framework
 slug: crewai
-schema_version: 3.1
+schema_version: 3.2
 title: CrewAI
 status: curated
 kind: framework

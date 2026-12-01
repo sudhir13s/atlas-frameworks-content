@@ -2,7 +2,7 @@
 id: framework/airllm
 type: framework
 slug: airllm
-schema_version: 3.1
+schema_version: 3.2
 title: AirLLM
 status: discovered
 category: framework-category/inference

@@ -2,7 +2,7 @@
 id: framework/feast
 type: framework
 slug: feast
-schema_version: 3.1
+schema_version: 3.2
 title: Feast
 status: curated
 kind: tool

@@ -2,7 +2,7 @@
 id: framework/rank-bm25
 type: framework
 slug: rank-bm25
-schema_version: 3.1
+schema_version: 3.2
 title: Rank-BM25
 status: curated
 kind: library

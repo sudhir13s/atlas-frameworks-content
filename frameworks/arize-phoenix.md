@@ -2,7 +2,7 @@
 id: framework/arize-phoenix
 type: framework
 slug: arize-phoenix
-schema_version: 3.1
+schema_version: 3.2
 title: Arize Phoenix
 status: discovered
 kind: tool

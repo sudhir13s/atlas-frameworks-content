@@ -2,7 +2,7 @@
 id: framework/faiss
 type: framework
 slug: faiss
-schema_version: 3.1
+schema_version: 3.2
 title: Faiss
 status: curated
 kind: library

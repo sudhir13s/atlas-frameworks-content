@@ -2,7 +2,7 @@
 id: framework/weaviate
 type: framework
 slug: weaviate
-schema_version: 3.1
+schema_version: 3.2
 title: Weaviate
 status: curated
 kind: tool

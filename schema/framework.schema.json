@@ -17,11 +17,11 @@
   ],
   "properties": {
     "type": { "const": "framework" },
-    "schema_version": { "const": 3.1 },
+    "schema_version": { "const": 3.2 },
     "status": {
       "type": "string",
       "enum": ["curated", "discovered"],
-      "description": "curated: a person wrote the record's prose and judgements; discovered: the discovery step copied it from repository and registry facts and nobody has written it yet"
+      "description": "curated: a person wrote the record's prose and judgements; discovered: the discovery step copied it from repository and registry facts and no person has written it yet (its `description`, `best_for` and `not_ideal_for`, when present, a model wrote from the project's README, with their `provenance`)"
     },
     "kind": {
       "type": "string",
@@ -36,8 +36,8 @@
     "subcategory": { "type": "string", "description": "finer grouping inside the category, as the source names it" },
     "tagline": { "type": "string" },
     "description": { "type": "string", "description": "what the project is, in prose; its only home (the body does not repeat it); required of a curated record" },
-    "best_for": { "type": "string" },
-    "not_ideal_for": { "type": "string" },
+    "best_for": { "type": "string", "description": "who or what the project suits, as a comma-separated list of short phrases" },
+    "not_ideal_for": { "type": "string", "description": "what the project does not suit, as a comma-separated list of short phrases" },
     "key_features": { "type": "array", "items": { "type": "string" } },
     "use_cases": { "type": "array", "items": { "type": "string" } },
     "pros": { "type": "array", "items": { "type": "string" } },
@@ -111,6 +111,11 @@
         "observed_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
         "source": { "type": "string", "format": "uri" }
       }
+    },
+    "provenance": {
+      "$ref": "_shared.schema.json#/$defs/provenance",
+      "description": "the evidence of the model-written prose: one span of the project's README for each field written",
+      "properties": { "quotes": { "propertyNames": { "enum": ["description", "best_for", "not_ideal_for"] } } }
     }
   },
   "required": ["status", "category"],

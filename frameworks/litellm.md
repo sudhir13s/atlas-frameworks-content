@@ -2,7 +2,7 @@
 id: framework/litellm
 type: framework
 slug: litellm
-schema_version: 3.1
+schema_version: 3.2
 title: LiteLLM
 status: curated
 kind: library

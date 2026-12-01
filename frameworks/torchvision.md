@@ -2,7 +2,7 @@
 id: framework/torchvision
 type: framework
 slug: torchvision
-schema_version: 3.1
+schema_version: 3.2
 title: torchvision
 status: curated
 kind: library

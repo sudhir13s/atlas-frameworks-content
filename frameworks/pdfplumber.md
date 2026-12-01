@@ -2,7 +2,7 @@
 id: framework/pdfplumber
 type: framework
 slug: pdfplumber
-schema_version: 3.1
+schema_version: 3.2
 title: pdfplumber
 status: curated
 kind: library

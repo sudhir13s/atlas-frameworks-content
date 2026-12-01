@@ -2,7 +2,7 @@
 id: framework/guidance
 type: framework
 slug: guidance
-schema_version: 3.1
+schema_version: 3.2
 title: Guidance
 status: curated
 kind: library

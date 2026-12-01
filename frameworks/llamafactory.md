@@ -2,7 +2,7 @@
 id: framework/llamafactory
 type: framework
 slug: llamafactory
-schema_version: 3.1
+schema_version: 3.2
 title: LlamaFactory
 status: discovered
 category: framework-category/fine-tuning

@@ -2,7 +2,7 @@
 id: framework/<slug>
 type: framework
 slug: <slug>
-schema_version: 3.1              # the schema's current version; the schema refuses any other
+schema_version: 3.2              # the schema's current version; the schema refuses any other
 title: "<Project name>"
 status: curated                    # curated (a person wrote it; the six fields marked * are required) | discovered (repository facts only)
 kind: framework                    # framework | library | tool; omit until someone has judged it
@@ -10,8 +10,8 @@ category: framework-category/<slug>
 subcategory: <finer-grouping>     # *
 tagline: "<one line>"
 description: "<what it is>"        # * the prose, stored once: the record has no body
-best_for: "<who should pick it>"   # *
-not_ideal_for: "<who should not>"
+best_for: "<who should pick it>"   # * comma-separated short phrases
+not_ideal_for: "<who should not>"  # comma-separated short phrases
 key_features: ["<feature>"]       # *
 use_cases: ["<use case>"]         # *
 pros: ["<pro>"]                   # *
@@ -39,6 +39,13 @@ registry_signals:                  # owned by the jobs; numbers that change
   source: "<url>"
 aliases: ["<owner/repo>"]
 locked: [description, kind]        # field paths no job may change
+provenance:                        # only on a discovered record whose prose a model wrote from the README
+  generated_by: { job: frameworks-sync, run_id: <int> }
+  review: { score: <0-10> }
+  quotes:
+    description: ["<span of the README>"]
+    best_for: ["<span of the README>"]
+    not_ideal_for: ["<span of the README>"]
 tags: [<tag>]
 updated: <YYYY-MM-DD>
 sources:

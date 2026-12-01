@@ -2,7 +2,7 @@
 id: framework/stanza
 type: framework
 slug: stanza
-schema_version: 3.1
+schema_version: 3.2
 title: Stanza
 status: curated
 kind: library

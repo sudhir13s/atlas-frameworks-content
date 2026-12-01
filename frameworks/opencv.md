@@ -2,7 +2,7 @@
 id: framework/opencv
 type: framework
 slug: opencv
-schema_version: 3.1
+schema_version: 3.2
 title: OpenCV
 status: curated
 kind: library

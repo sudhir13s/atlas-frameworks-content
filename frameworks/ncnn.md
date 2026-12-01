@@ -2,7 +2,7 @@
 id: framework/ncnn
 type: framework
 slug: ncnn
-schema_version: 3.1
+schema_version: 3.2
 title: ncnn
 status: curated
 kind: framework

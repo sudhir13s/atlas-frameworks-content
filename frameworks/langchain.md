@@ -2,7 +2,7 @@
 id: framework/langchain
 type: framework
 slug: langchain
-schema_version: 3.1
+schema_version: 3.2
 title: LangChain
 status: curated
 kind: framework

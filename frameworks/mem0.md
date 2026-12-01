@@ -2,7 +2,7 @@
 id: framework/mem0
 type: framework
 slug: mem0
-schema_version: 3.1
+schema_version: 3.2
 title: Mem0
 status: discovered
 category: framework-category/agents

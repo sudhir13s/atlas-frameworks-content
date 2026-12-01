@@ -2,7 +2,7 @@
 id: framework/pinecone
 type: framework
 slug: pinecone
-schema_version: 3.1
+schema_version: 3.2
 title: Pinecone
 status: curated
 kind: tool

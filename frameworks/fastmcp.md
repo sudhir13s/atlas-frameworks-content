@@ -2,7 +2,7 @@
 id: framework/fastmcp
 type: framework
 slug: fastmcp
-schema_version: 3.1
+schema_version: 3.2
 title: FastMCP
 status: discovered
 category: framework-category/agents

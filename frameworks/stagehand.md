@@ -2,7 +2,7 @@
 id: framework/stagehand
 type: framework
 slug: stagehand
-schema_version: 3.1
+schema_version: 3.2
 title: Stagehand
 status: discovered
 category: framework-category/agents

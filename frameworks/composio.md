@@ -2,7 +2,7 @@
 id: framework/composio
 type: framework
 slug: composio
-schema_version: 3.1
+schema_version: 3.2
 title: Composio
 status: discovered
 category: framework-category/agents

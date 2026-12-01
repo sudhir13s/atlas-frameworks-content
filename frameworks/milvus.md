@@ -2,7 +2,7 @@
 id: framework/milvus
 type: framework
 slug: milvus
-schema_version: 3.1
+schema_version: 3.2
 title: Milvus
 status: curated
 kind: tool

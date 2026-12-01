@@ -2,7 +2,7 @@
 id: framework/paddleocr
 type: framework
 slug: paddleocr
-schema_version: 3.1
+schema_version: 3.2
 title: PaddleOCR
 status: curated
 kind: library

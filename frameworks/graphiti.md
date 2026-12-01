@@ -2,7 +2,7 @@
 id: framework/graphiti
 type: framework
 slug: graphiti
-schema_version: 3.1
+schema_version: 3.2
 title: Graphiti
 status: curated
 kind: framework

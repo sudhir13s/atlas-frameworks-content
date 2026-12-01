@@ -2,7 +2,7 @@
 id: framework/fastai
 type: framework
 slug: fastai
-schema_version: 3.1
+schema_version: 3.2
 title: fastai
 status: discovered
 category: framework-category/training

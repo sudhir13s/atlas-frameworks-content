@@ -37,8 +37,9 @@ own fields — see `schema/<type>.schema.json`. Put **structured/reference data 
 - `tags`: lowercase, hyphen-separated.
 - `updated`: ISO date (`YYYY-MM-DD`).
 - `sources[]`: `{ url, title, trust }` — `trust` in `[0,1]`. Open-source-first; cite, do not copy.
-- `schema_version`: the version of the type's schema. Every schema fixes the value (`3.1`) and a record with any other is refused; a breaking change raises it and converts every record.
+- `schema_version`: the version of the type's schema. Every schema fixes the value (`framework`: `3.2`, every other type: `3.1`) and a record with any other is refused; a breaking change raises it and converts every record.
 - **No unknown fields** on any type, at the top level or inside a block of fixed shape.
+- **Model-written text carries one `provenance` block**, defined once in `schema/_shared.schema.json` and identical in every atlas content repository: `quotes` (each written field mapped to the source spans it rests on), and the Critic's `review` with the `generated_by` job run. A record a person wrote has none.
 
 ## Body sections
 
@@ -66,7 +67,9 @@ own fields — see `schema/<type>.schema.json`. Put **structured/reference data 
   (Overview → Landscape → Notes) are optional.
 - **framework** — one framework, library or tool. `status` says who wrote the record: `curated`
   (a person; `subcategory`, `description`, `best_for`, `key_features`, `use_cases` and `pros` are
-  then required) or `discovered` (the discovery step, from repository facts alone). `kind` is `framework` (code you build inside),
+  then required) or `discovered` (the discovery step, from repository facts alone; `frameworks-sync`
+  may then write its `description`, `best_for` and `not_ideal_for` from the project's README, with
+  their `provenance`). `kind` is `framework` (code you build inside),
   `library` (code you call) or `tool` (a program or service you run); it is absent on a record
   copied from GitHub facts alone, because no fact says which it is. `category` is a
   `framework-category/<slug>` ID. Authored fields: `tagline`, `description`, `best_for`,

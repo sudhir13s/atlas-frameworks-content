@@ -2,7 +2,7 @@
 id: framework/vespa
 type: framework
 slug: vespa
-schema_version: 3.1
+schema_version: 3.2
 title: Vespa
 status: curated
 kind: tool

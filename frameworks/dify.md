@@ -2,7 +2,7 @@
 id: framework/dify
 type: framework
 slug: dify
-schema_version: 3.1
+schema_version: 3.2
 title: Dify
 status: discovered
 category: framework-category/llm-frameworks

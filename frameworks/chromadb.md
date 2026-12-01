@@ -2,7 +2,7 @@
 id: framework/chromadb
 type: framework
 slug: chromadb
-schema_version: 3.1
+schema_version: 3.2
 title: Chroma
 status: curated
 kind: tool

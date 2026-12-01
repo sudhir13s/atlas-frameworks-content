@@ -2,7 +2,7 @@
 id: framework/metagpt
 type: framework
 slug: metagpt
-schema_version: 3.1
+schema_version: 3.2
 title: MetaGPT
 status: discovered
 category: framework-category/agents
