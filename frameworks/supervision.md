@@ -2,7 +2,7 @@
 id: framework/supervision
 type: framework
 slug: supervision
-schema_version: 3.1
+schema_version: 3.2
 title: supervision
 status: discovered
 category: framework-category/computer-vision

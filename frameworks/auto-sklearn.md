@@ -2,7 +2,7 @@
 id: framework/auto-sklearn
 type: framework
 slug: auto-sklearn
-schema_version: 3.1
+schema_version: 3.2
 title: auto-sklearn
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/vllm
 type: framework
 slug: vllm
-schema_version: 3.1
+schema_version: 3.2
 title: vLLM
 status: curated
 kind: tool

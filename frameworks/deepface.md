@@ -2,7 +2,7 @@
 id: framework/deepface
 type: framework
 slug: deepface
-schema_version: 3.1
+schema_version: 3.2
 title: DeepFace
 status: discovered
 category: framework-category/computer-vision

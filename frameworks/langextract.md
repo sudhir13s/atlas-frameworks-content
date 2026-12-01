@@ -2,7 +2,7 @@
 id: framework/langextract
 type: framework
 slug: langextract
-schema_version: 3.1
+schema_version: 3.2
 title: LangExtract
 status: curated
 kind: library

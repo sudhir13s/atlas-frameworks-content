@@ -2,7 +2,7 @@
 id: framework/sglang
 type: framework
 slug: sglang
-schema_version: 3.1
+schema_version: 3.2
 title: SGLang
 status: discovered
 category: framework-category/llm-serving

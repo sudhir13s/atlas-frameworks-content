@@ -2,7 +2,7 @@
 id: framework/qdrant
 type: framework
 slug: qdrant
-schema_version: 3.1
+schema_version: 3.2
 title: Qdrant
 status: curated
 kind: tool

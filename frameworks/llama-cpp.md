@@ -2,7 +2,7 @@
 id: framework/llama-cpp
 type: framework
 slug: llama-cpp
-schema_version: 3.1
+schema_version: 3.2
 title: llama.cpp
 status: curated
 kind: library

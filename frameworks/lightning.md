@@ -2,7 +2,7 @@
 id: framework/lightning
 type: framework
 slug: lightning
-schema_version: 3.1
+schema_version: 3.2
 title: PyTorch Lightning
 status: curated
 kind: framework

@@ -2,7 +2,7 @@
 id: framework/ai
 type: framework
 slug: ai
-schema_version: 3.1
+schema_version: 3.2
 title: AI SDK
 status: discovered
 category: framework-category/llm-frameworks

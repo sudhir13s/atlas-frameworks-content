@@ -2,7 +2,7 @@
 id: framework/rllib
 type: framework
 slug: rllib
-schema_version: 3.1
+schema_version: 3.2
 title: RLlib
 status: curated
 kind: library

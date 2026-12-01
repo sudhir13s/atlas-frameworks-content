@@ -2,7 +2,7 @@
 id: framework/wandb
 type: framework
 slug: wandb
-schema_version: 3.1
+schema_version: 3.2
 title: Weights & Biases
 status: curated
 kind: tool

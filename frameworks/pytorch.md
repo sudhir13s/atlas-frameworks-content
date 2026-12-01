@@ -2,7 +2,7 @@
 id: framework/pytorch
 type: framework
 slug: pytorch
-schema_version: 3.1
+schema_version: 3.2
 title: PyTorch
 status: curated
 kind: framework

@@ -2,7 +2,7 @@
 id: framework/mineru
 type: framework
 slug: mineru
-schema_version: 3.1
+schema_version: 3.2
 title: MinerU
 status: curated
 kind: tool

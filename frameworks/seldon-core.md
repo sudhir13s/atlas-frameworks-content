@@ -2,7 +2,7 @@
 id: framework/seldon-core
 type: framework
 slug: seldon-core
-schema_version: 3.1
+schema_version: 3.2
 title: Seldon Core
 status: curated
 kind: tool

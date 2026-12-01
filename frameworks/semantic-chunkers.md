@@ -2,7 +2,7 @@
 id: framework/semantic-chunkers
 type: framework
 slug: semantic-chunkers
-schema_version: 3.1
+schema_version: 3.2
 title: Semantic Chunkers
 status: curated
 kind: library

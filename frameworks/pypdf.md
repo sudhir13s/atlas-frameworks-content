@@ -2,7 +2,7 @@
 id: framework/pypdf
 type: framework
 slug: pypdf
-schema_version: 3.1
+schema_version: 3.2
 title: pypdf
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/gymnasium
 type: framework
 slug: gymnasium
-schema_version: 3.1
+schema_version: 3.2
 title: Gymnasium
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/dask
 type: framework
 slug: dask
-schema_version: 3.1
+schema_version: 3.2
 title: Dask
 status: curated
 kind: library

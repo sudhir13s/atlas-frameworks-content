@@ -2,7 +2,7 @@
 id: framework/dspy
 type: framework
 slug: dspy
-schema_version: 3.1
+schema_version: 3.2
 title: DSPy
 status: curated
 kind: framework

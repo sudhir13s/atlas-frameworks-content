@@ -5,6 +5,20 @@ All notable changes to `ai-frameworks-content`. Grouped by schema version / rele
 
 ## [Unreleased]
 
+### Schema 3.2 for `framework`: `provenance` for model-written prose (additive)
+
+All 182 `framework` records were converted to `3.2` by changing `schema_version` only; `updated`
+was left alone.
+
+- **Added** `provenance` to `schema/_shared.schema.json`, the same definition in every atlas
+  content repository: `quotes` (each written text field mapped to a list of source spans), and
+  `generated_by` (`job`, `run_id`) with `review` (`score`), stated together on text a job wrote.
+- **Added** `framework.provenance`: a discovered record whose `description`, `best_for` and
+  `not_ideal_for` a model wrote from the project's README states their spans there. No record
+  carries it yet.
+- **Changed** the descriptions of `best_for` and `not_ideal_for`: a comma-separated list of
+  short phrases, as the records already hold them.
+
 ### Schema 3.1 (a declared package, a required link; additive field, tighter rule)
 
 All records were converted to `3.1` by changing `schema_version` only; `updated` was left alone

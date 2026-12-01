@@ -2,7 +2,7 @@
 id: framework/crawl4ai
 type: framework
 slug: crawl4ai
-schema_version: 3.1
+schema_version: 3.2
 title: Crawl4AI
 status: curated
 kind: library

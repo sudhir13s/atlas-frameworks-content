@@ -2,7 +2,7 @@
 id: framework/colossalai
 type: framework
 slug: colossalai
-schema_version: 3.1
+schema_version: 3.2
 title: Colossal-AI
 status: curated
 kind: framework

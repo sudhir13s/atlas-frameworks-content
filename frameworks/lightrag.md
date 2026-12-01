@@ -2,7 +2,7 @@
 id: framework/lightrag
 type: framework
 slug: lightrag
-schema_version: 3.1
+schema_version: 3.2
 title: LightRAG
 status: curated
 kind: framework

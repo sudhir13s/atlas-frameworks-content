@@ -2,7 +2,7 @@
 id: framework/openhands
 type: framework
 slug: openhands
-schema_version: 3.1
+schema_version: 3.2
 title: OpenHands
 status: discovered
 category: framework-category/agents

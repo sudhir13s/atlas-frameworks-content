@@ -2,7 +2,7 @@
 id: framework/ragas
 type: framework
 slug: ragas
-schema_version: 3.1
+schema_version: 3.2
 title: Ragas
 status: curated
 kind: framework

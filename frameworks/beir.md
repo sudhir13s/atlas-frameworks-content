@@ -2,7 +2,7 @@
 id: framework/beir
 type: framework
 slug: beir
-schema_version: 3.1
+schema_version: 3.2
 title: BEIR
 status: curated
 kind: library

@@ -2,7 +2,7 @@
 id: framework/ragflow
 type: framework
 slug: ragflow
-schema_version: 3.1
+schema_version: 3.2
 title: RAGFlow
 status: curated
 kind: tool

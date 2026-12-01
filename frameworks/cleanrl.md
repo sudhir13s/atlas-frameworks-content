@@ -2,7 +2,7 @@
 id: framework/cleanrl
 type: framework
 slug: cleanrl
-schema_version: 3.1
+schema_version: 3.2
 title: CleanRL
 status: curated
 kind: library

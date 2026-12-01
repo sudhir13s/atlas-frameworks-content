@@ -2,7 +2,7 @@
 id: framework/sentence-transformers
 type: framework
 slug: sentence-transformers
-schema_version: 3.1
+schema_version: 3.2
 title: Sentence Transformers
 status: curated
 kind: library

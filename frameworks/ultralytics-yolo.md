@@ -2,7 +2,7 @@
 id: framework/ultralytics-yolo
 type: framework
 slug: ultralytics-yolo
-schema_version: 3.1
+schema_version: 3.2
 title: Ultralytics YOLO
 status: curated
 kind: library

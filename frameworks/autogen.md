@@ -2,7 +2,7 @@
 id: framework/autogen
 type: framework
 slug: autogen
-schema_version: 3.1
+schema_version: 3.2
 title: AutoGen
 status: curated
 kind: framework

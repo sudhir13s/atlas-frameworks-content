@@ -2,7 +2,7 @@
 id: framework/giskard
 type: framework
 slug: giskard
-schema_version: 3.1
+schema_version: 3.2
 title: Giskard
 status: curated
 kind: library

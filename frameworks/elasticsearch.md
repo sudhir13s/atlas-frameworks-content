@@ -2,7 +2,7 @@
 id: framework/elasticsearch
 type: framework
 slug: elasticsearch
-schema_version: 3.1
+schema_version: 3.2
 title: Elasticsearch
 status: curated
 kind: tool

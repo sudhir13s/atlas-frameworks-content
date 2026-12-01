@@ -2,7 +2,7 @@
 id: framework/great-expectations
 type: framework
 slug: great-expectations
-schema_version: 3.1
+schema_version: 3.2
 title: Great Expectations
 status: curated
 kind: framework

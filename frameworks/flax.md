@@ -2,7 +2,7 @@
 id: framework/flax
 type: framework
 slug: flax
-schema_version: 3.1
+schema_version: 3.2
 title: Flax
 status: curated
 kind: library

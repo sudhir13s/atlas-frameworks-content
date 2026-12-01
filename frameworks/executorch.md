@@ -2,7 +2,7 @@
 id: framework/executorch
 type: framework
 slug: executorch
-schema_version: 3.1
+schema_version: 3.2
 title: ExecuTorch
 status: curated
 kind: framework

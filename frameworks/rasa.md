@@ -2,7 +2,7 @@
 id: framework/rasa
 type: framework
 slug: rasa
-schema_version: 3.1
+schema_version: 3.2
 title: Rasa Open Source
 status: discovered
 category: framework-category/nlp

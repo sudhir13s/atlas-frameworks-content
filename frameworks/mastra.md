@@ -2,7 +2,7 @@
 id: framework/mastra
 type: framework
 slug: mastra
-schema_version: 3.1
+schema_version: 3.2
 title: Mastra
 status: discovered
 category: framework-category/agents

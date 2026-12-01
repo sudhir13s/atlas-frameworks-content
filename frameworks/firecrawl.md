@@ -2,7 +2,7 @@
 id: framework/firecrawl
 type: framework
 slug: firecrawl
-schema_version: 3.1
+schema_version: 3.2
 title: Firecrawl
 status: curated
 kind: tool

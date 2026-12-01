@@ -2,7 +2,7 @@
 id: framework/streamlit
 type: framework
 slug: streamlit
-schema_version: 3.1
+schema_version: 3.2
 title: Streamlit
 status: discovered
 category: framework-category/other

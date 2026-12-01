@@ -2,7 +2,7 @@
 id: framework/ray-tune
 type: framework
 slug: ray-tune
-schema_version: 3.1
+schema_version: 3.2
 title: Ray Tune
 status: curated
 kind: library

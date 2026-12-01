@@ -2,7 +2,7 @@
 id: framework/pgvector
 type: framework
 slug: pgvector
-schema_version: 3.1
+schema_version: 3.2
 title: pgvector
 status: curated
 kind: tool

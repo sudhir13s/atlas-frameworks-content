@@ -2,7 +2,7 @@
 id: framework/jax
 type: framework
 slug: jax
-schema_version: 3.1
+schema_version: 3.2
 title: JAX
 status: curated
 kind: library

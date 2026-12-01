@@ -2,7 +2,7 @@
 id: framework/directml
 type: framework
 slug: directml
-schema_version: 3.1
+schema_version: 3.2
 title: DirectML
 status: curated
 kind: library

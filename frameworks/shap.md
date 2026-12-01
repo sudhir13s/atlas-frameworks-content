@@ -2,7 +2,7 @@
 id: framework/shap
 type: framework
 slug: shap
-schema_version: 3.1
+schema_version: 3.2
 title: SHAP
 status: discovered
 category: framework-category/other

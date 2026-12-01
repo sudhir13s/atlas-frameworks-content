@@ -2,7 +2,7 @@
 id: framework/bentoml
 type: framework
 slug: bentoml
-schema_version: 3.1
+schema_version: 3.2
 title: BentoML
 status: curated
 kind: framework
